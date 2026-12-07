@@ -4,13 +4,17 @@ import { offices } from "@/data/offices";
 
 const practices = [
   { href: "/what-we-do", label: "What we do" },
-  { href: "/studio", label: "Capabilities" },
+  { href: "/investor-readiness", label: "Investor readiness" },
+  { href: "/studio", label: "Venture studio" },
+  { href: "/real-assets", label: "Real assets" },
   { href: "/portfolio", label: "Work" },
   { href: "/process", label: "Process" },
 ] as const;
 
 const firm = [
   { href: "/about", label: "The firm" },
+  { href: "/team", label: "Team" },
+  { href: "/investors", label: "Investors" },
   { href: "/opportunities", label: "Careers" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },
@@ -72,8 +76,21 @@ export function Footer() {
         </div>
       </div>
 
+      <div className="wrap border-t border-line py-6">
+        <p className="max-w-[60rem] text-[11.5px] leading-[1.7] text-ink-faint">
+          P36 Ventures LLC is a limited liability company registered in Wyoming, USA.
+          P36 provides advisory, consulting and venture-building services. It is not a
+          registered broker-dealer or investment adviser, is not authorised by the UK
+          Financial Conduct Authority, and does not arrange, negotiate or execute
+          securities transactions or hold client money. Nothing on this website is an
+          offer or solicitation to buy or sell any security, or investment, tax or legal
+          advice. Figures describe P36&apos;s own engagements and are not a guarantee of
+          future results.
+        </p>
+      </div>
+
       <div className="wrap flex flex-wrap items-center justify-between gap-3 border-t border-line py-5 text-[12px] text-ink-faint">
-        <span>© {new Date().getFullYear()} P36 Ventures. All rights reserved.</span>
+        <span>© {new Date().getFullYear()} P36 Ventures LLC. All rights reserved.</span>
         <div className="flex items-center gap-6">
           <a
             href="https://www.linkedin.com/company/p36-ventures"

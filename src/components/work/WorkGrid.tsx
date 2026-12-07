@@ -90,6 +90,11 @@ function WorkCard({
             <p className="mt-3 text-[12.5px] leading-[1.65] text-ink-soft">
               {item.expand}
             </p>
+            {item.disclosure ? (
+              <p className="mt-3 border-l-2 border-line pl-3 text-[11.5px] leading-[1.6] text-ink-faint">
+                {item.disclosure}
+              </p>
+            ) : null}
           </div>
         </div>
       </div>

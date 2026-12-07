@@ -28,6 +28,8 @@ export type SelectedWorkItem = {
   image: MandateImage;
   logo?: Logo;
   websiteUrl?: string;
+  /** Related-party or other disclosure shown with the mandate. */
+  disclosure?: string;
 };
 
 export const selectedWork: SelectedWorkItem[] = [
@@ -51,7 +53,7 @@ export const selectedWork: SelectedWorkItem[] = [
       shape: "wide",
     },
     expand:
-      "Prospex came to us pre-seed with a strong product and no investor-ready narrative. We rebuilt the data room, sharpened the raise story, and ran the process end to end through close. Ongoing work covers corporate structuring and executive performance coaching.",
+      "Prospex came to us pre-seed with a strong product and no investor-ready narrative. We rebuilt the data room, sharpened the raise story, and supported the company through to the close of its $600K seed round. Ongoing work covers corporate structuring and executive performance coaching.",
   },
   {
     id: "terra",
@@ -59,7 +61,7 @@ export const selectedWork: SelectedWorkItem[] = [
     desc: "Lead capital advisory and investment memorandum for a regional ecosystem fund.",
     type: "capital",
     sector: "Regen",
-    stage: "$200M architecture",
+    stage: "$200M structure advised",
     status: "Current",
     year: "2025",
     image: {
@@ -97,8 +99,10 @@ export const selectedWork: SelectedWorkItem[] = [
     desc: "Fractional CEO professionalizing a wellness-focused micro-VC.",
     type: "studio",
     sector: "Fintech",
-    stage: "Fractional CEO",
+    stage: "Affiliated",
     status: "Ongoing",
+    disclosure:
+      "Related party: Ageless Media Group is affiliated with P36 Ventures and is led by a P36 founder. Shown for transparency, not as an arm's-length client mandate.",
     year: "2025",
     image: {
       src: "/photos/mandates/ageless.jpg",

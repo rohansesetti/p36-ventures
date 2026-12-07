@@ -1,6 +1,9 @@
 /** Options shared by the site's forms and the API routes that receive them. */
 
 export const briefingObjectives = [
+  "Investor Readiness",
+  "Investor Access",
+  "Real Assets",
   "Capital Sourcing",
   "GTM Execution",
   "Structural Governance",

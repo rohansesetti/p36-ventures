@@ -16,12 +16,22 @@ const arms = [
   {
     id: "capital",
     title: "Capital",
-    desc: "We design the stack and run the process: modeling, memorandum, data room, and coverage through close. Scoped as a transaction, not a retainer.",
-    href: "/studio#capital",
-    cta: "Capital practice →",
+    desc: "We get companies investor-ready: modeling, memorandum, data room, and investor narrative, with a fixed-scope readiness package as the starting point.",
+    href: "/investor-readiness",
+    cta: "Investor Readiness Package →",
     image: "/photos/fields/capital.jpg",
     alt: "A bright workspace looking out onto the city",
     tint: "gold" as const,
+  },
+  {
+    id: "real-assets",
+    title: "Real assets",
+    desc: "We source, underwrite and structure land, industrial, self-storage and infrastructure assets for investors and family offices.",
+    href: "/real-assets",
+    cta: "Real assets practice →",
+    image: "/photos/mandates/terra.jpg",
+    alt: "Sunlit path through a dense forest",
+    tint: "green" as const,
   },
 ] as const;
 
@@ -31,25 +41,25 @@ export function Disciplines() {
       <div className="wrap">
         <Reveal>
           <p className="heading-serif mb-10 max-w-[40rem] text-[clamp(1.375rem,2.6vw,1.875rem)] font-light leading-[1.4]">
-            Two practices.{" "}
+            Three practices.{" "}
             <span className="text-ink-soft">The same operating standard.</span>
           </p>
         </Reveal>
 
         <Reveal>
-          <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-0 md:border-y md:border-line">
+          <ul className="grid grid-cols-1 gap-3 md:grid-cols-3 md:gap-0 md:border-y md:border-line">
             {arms.map((arm, i) => (
               <li
                 key={arm.id}
-                className={`md:px-10 md:py-12 ${
+                className={`md:px-8 md:py-12 ${
                   i > 0 ? "md:border-l md:border-line" : ""
-                } ${i === 0 ? "md:pl-0" : ""} ${i === 1 ? "md:pr-0" : ""}`}
+                } ${i === 0 ? "md:pl-0" : ""} ${i === arms.length - 1 ? "md:pr-0" : ""}`}
               >
                 <PhotoTint
                   src={arm.image}
                   alt={arm.alt}
                   tint={arm.tint}
-                  sizes="(min-width: 768px) 45vw, 92vw"
+                  sizes="(min-width: 768px) 30vw, 92vw"
                   className="mb-8 aspect-[16/10] w-full"
                 />
                 <h3 className="heading-serif text-[clamp(2rem,4vw,3rem)] font-light uppercase leading-none tracking-[0.02em]">

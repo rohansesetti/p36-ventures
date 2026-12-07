@@ -137,6 +137,11 @@ function WorkRow({
             <div className="md:col-span-3 md:col-start-3">
               <p className="label-v2 mb-2 md:hidden">What we did</p>
               <p className="text-[14px] leading-[1.75] text-ink-soft">{item.expand}</p>
+              {item.disclosure ? (
+                <p className="mt-4 border-l-2 border-line pl-3 text-[12.5px] leading-[1.6] text-ink-faint">
+                  {item.disclosure}
+                </p>
+              ) : null}
               {item.websiteUrl ? (
                 <a
                   href={item.websiteUrl}

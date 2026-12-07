@@ -8,6 +8,10 @@ import { briefingObjectives as objectives } from "@/data/forms";
 export function ContactForm() {
   const searchParams = useSearchParams();
   const prefilledEmail = searchParams.get("email") ?? "";
+  const requestedObjective = searchParams.get("objective") ?? "";
+  const prefilledObjective = (objectives as readonly string[]).includes(requestedObjective)
+    ? requestedObjective
+    : "";
   const [submitted, setSubmitted] = useState(false);
   const [email, setEmail] = useState(prefilledEmail);
 
@@ -124,7 +128,7 @@ export function ContactForm() {
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 12 8'%3E%3Cpath stroke='%231A1A1A' stroke-opacity='0.45' stroke-linecap='round' stroke-width='1' d='m1 1.5 5 4 5-4'/%3E%3C/svg%3E")`,
           }}
-          defaultValue=""
+          defaultValue={prefilledObjective}
         >
           <option value="" disabled>
             Select one
