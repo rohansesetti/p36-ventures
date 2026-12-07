@@ -54,7 +54,7 @@ const tracks = [
     id: "sprint",
     range: "Capital",
     title: "Raise",
-    desc: "Structure, diligence, and process management through close.",
+    desc: "Structure, diligence readiness, and investor materials.",
     href: "/studio#capital",
     accent: false,
     cells: [

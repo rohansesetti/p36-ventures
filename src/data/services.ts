@@ -34,7 +34,7 @@ export const serviceCategories: ServiceCategory[] = [
   {
     id: "fundraising",
     label: "Fundraising support",
-    blurb: "The stack, the story, and the process through close.",
+    blurb: "The stack, the story, and the materials investors expect.",
     serviceSlugs: [
       "fractional-cfo",
       "fundraising-advisory",
@@ -110,11 +110,11 @@ export const services: Service[] = [
   {
     slug: "fundraising-advisory",
     title: "Fundraising advisory",
-    forLine: "for process, narrative, and close",
+    forLine: "for readiness, narrative, and materials",
     icon: "globe",
     categoryId: "fundraising",
     eyebrow: "Capital raising",
-    lead: "A round is a transaction. We design the process, write the materials, approach the right investors, and stay on it through term sheet and close — not as a coach on the sideline.",
+    lead: "A round is a transaction. We help design the process, write the materials, and prepare the company for investor diligence — not as a coach on the sideline.",
     when: [
       {
         title: "The last raise was informal",
@@ -126,7 +126,7 @@ export const services: Service[] = [
       },
       {
         title: "You need coverage, not a list",
-        body: "We map, introduce, and run the sequence. A spreadsheet of names is not coverage.",
+        body: "We map the right investors and help you plan the sequence. A spreadsheet of names is not a plan.",
       },
     ],
     method: [
@@ -140,7 +140,7 @@ export const services: Service[] = [
       },
       {
         title: "Run the process",
-        body: "Target list, introductions, meeting cadence, and negotiation through close.",
+        body: "Target list, meeting preparation, and support as the company runs its process.",
       },
     ],
     deliverables: [
@@ -148,7 +148,7 @@ export const services: Service[] = [
       "Investor narrative and memorandum",
       "Target list with routes to introduction",
       "Data room populated and indexed",
-      "Process management through close",
+      "Raise preparation support",
     ],
     related: ["fractional-cfo", "financial-modelling", "investor-relations"],
   },
@@ -384,7 +384,7 @@ export const services: Service[] = [
     icon: "nodes",
     categoryId: "transactions",
     eyebrow: "M&A",
-    lead: "When the event is a sale, a purchase, or a structured round, we run the work around it — positioning, materials, counterparties, and the close. Boutique coverage, institutional artifacts.",
+    lead: "When the event is a sale, a purchase, or a structured round, we prepare the work around it — positioning, materials, and analysis — alongside your lawyers and any regulated adviser. Boutique team, institutional artifacts.",
     when: [
       {
         title: "An inbound has arrived",
@@ -410,15 +410,15 @@ export const services: Service[] = [
       },
       {
         title: "Execute",
-        body: "Coverage, negotiation support, and close. We stay until the documents are signed.",
+        body: "Analysis and negotiation support alongside your legal and regulated advisers, until the documents are signed.",
       },
     ],
     deliverables: [
       "Process letter and timetable",
       "CIM or investment memorandum",
       "Valuation and structure paper",
-      "Counterparty coverage",
-      "Negotiation and close support",
+      "Counterparty mapping",
+      "Negotiation support",
     ],
     related: ["business-valuation", "cim", "due-diligence"],
   },
@@ -455,7 +455,7 @@ export const services: Service[] = [
       },
       {
         title: "Raise",
-        body: "Materials, process, and close — then a clean handover or a continued seat.",
+        body: "Materials and raise preparation — then a clean handover or a continued seat.",
       },
     ],
     deliverables: [

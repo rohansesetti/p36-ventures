@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 const stats = [
-  { num: "$200M+", desc: "Capital structured for founders" },
+  { num: "$1.9M", desc: "Closed for clients (Solaryn, Prospex)" },
+  { num: "$200M+", desc: "Capital structures advised (incl. TERRA)" },
   { num: "12", desc: "Companies advised or built" },
-  { num: "4", desc: "Teams in New York, Miami, London, Delhi" },
 ] as const;
 
 export function Hero() {
@@ -21,7 +21,8 @@ export function Hero() {
         </h1>
 
         <p className="mt-7 max-w-[30rem] text-[16px] leading-[1.65] text-ink-soft">
-          We work alongside founders to raise and scale, from formation
+          Capital advisory, venture building and real assets. We prepare
+          companies for investors and work alongside founders from formation
           through execution.
         </p>
 

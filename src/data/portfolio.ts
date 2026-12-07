@@ -80,8 +80,8 @@ export const portfolioItems: PortfolioItem[] = [
     logoWidth: 158,
     logoHeight: 50,
     result:
-      "Operating leadership for a wellness-focused micro-VC. Providing Fractional CEO services to professionalize the fund and strengthen portfolio oversight.",
-    outcomeEmphasis: "Fractional CEO services",
+      "Operating leadership for a wellness-focused micro-VC. Providing Fractional CEO services to professionalize the fund and strengthen portfolio oversight. Related party: affiliated with P36 Ventures.",
+    outcomeEmphasis: "Related party",
   },
   {
     id: "uic",

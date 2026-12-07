@@ -8,7 +8,7 @@ import { team } from "@/data/team";
 export const metadata: Metadata = {
   title: "The firm | P36 Ventures",
   description:
-    "P36 is a capital advisory and venture studio. We form companies, structure rounds, and sit in the operating seat through close.",
+    "P36 is a capital advisory and venture studio. We form companies, prepare them for investors, and sit in the operating seat.",
 };
 
 const practices = [
@@ -18,7 +18,7 @@ const practices = [
   },
   {
     title: "Capital",
-    desc: "We run the raise as a transaction. Model, memorandum, data room, coverage, and close.",
+    desc: "We prepare the raise properly. Model, memorandum, data room, and investor narrative.",
   },
 ] as const;
 
@@ -33,7 +33,7 @@ const seats = [
   },
   {
     title: "Coverage",
-    desc: "The investors who back companies at your stage, approached in the right order, with a story they can take to their investment committee.",
+    desc: "A clear view of the investors who back companies at your stage, and a story they can take to their investment committee.",
   },
 ] as const;
 
@@ -59,7 +59,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="The firm"
         title="In the operating seat."
-        lead="P36 is a capital advisory and a venture studio. We form companies, structure the stack, and stay through close — not as a consultant on the side."
+        lead="P36 is a capital advisory and a venture studio. We form companies, structure the stack, and stay involved — not as a consultant on the side."
       />
 
       <section className="section-v2">
@@ -162,6 +162,9 @@ export default function AboutPage() {
               </li>
             ))}
           </ul>
+          <Link href="/team" className="cta-link mt-8">
+            Meet the full team →
+          </Link>
         </div>
       </section>
 

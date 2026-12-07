@@ -16,8 +16,8 @@ const capitalCount = selectedWork.filter((i) => i.type === "capital").length;
 const summary = [
   { num: `${selectedWork.length}`, label: "Ventures built or financed" },
   { num: `${studioCount}`, label: "Studio companies" },
-  { num: `${capitalCount}`, label: "Capital raises" },
-  { num: "$200M+", label: "Capital structured" },
+  { num: `${capitalCount}`, label: "Capital mandates" },
+  { num: "$1.9M", label: "Capital closed for clients" },
 ] as const;
 
 export default function PortfolioPage() {
@@ -28,7 +28,7 @@ export default function PortfolioPage() {
         title={
           <>
             The companies we&apos;ve{" "}
-            <em className="font-light italic">built and backed</em>.
+            <em className="font-light italic">built and advised</em>.
           </>
         }
         lead="Every company here is one we worked on ourselves — as co-founder, as fractional leadership, or as the team that structured the capital. Open any card to read what we actually did."
