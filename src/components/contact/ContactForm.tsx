@@ -28,7 +28,7 @@ export function ContactForm() {
       });
       if (!res.ok) {
         const payload = await res.json().catch(() => null);
-        setError(payload?.error ?? "Something went wrong. Try again, or email services@p36ventures.com.");
+        setError(payload?.error ?? "Something went wrong. Try again, or email rohan@p36ventures.com.");
         return;
       }
       setSubmitted(true);
